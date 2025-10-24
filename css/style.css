@@ -1,0 +1,80 @@
+/* === General Theme === */
+body {
+  background-color: #ffffff;
+  color: #333;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* === Navbar === */
+.navbar {
+  background-color: #007bff; /* primary blue */
+}
+
+.navbar .nav-link {
+  color: #f8f9fa !important;
+  transition: 0.3s;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: #d1ecff !important; /* light blue highlight */
+  font-weight: 600;
+}
+
+/* === Hero Section === */
+.hero-section {
+  background: linear-gradient(rgba(0, 123, 255, 0.6), rgba(0, 123, 255, 0.6)),
+              url('../assets/images/banner.png') no-repeat center center/cover;
+  color: white;
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero-section h1 {
+  font-size: 2.8rem;
+  font-weight: bold;
+}
+
+.hero-section p {
+  font-size: 1.2rem;
+  margin-top: 10px;
+}
+
+/* === Buttons === */
+.btn-light {
+  color: #007bff;
+  background-color: #f8f9fa;
+  border: 2px solid #007bff;
+}
+
+.btn-light:hover {
+  background-color: #007bff;
+  color: white;
+}
+
+/* === Services Section === */
+.card {
+  border: none;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 15px rgba(0, 123, 255, 0.2);
+}
+
+.card-title {
+  color: #007bff;
+  font-weight: 600;
+}
+
+/* === Footer === */
+footer {
+  background-color: #007bff;
+  color: white;
+  padding: 15px 0;
+}
